@@ -1,0 +1,18 @@
+@import "tailwindcss";
+
+/* Zero-animation utilitarian policy: disable CSS transitions and non-spinner animations */
+*,
+*::before,
+*::after {
+  transition: none !important;
+}
+
+.medislot-spinner {
+  animation: medislot-spin 0.8s linear infinite;
+}
+
+@keyframes medislot-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
